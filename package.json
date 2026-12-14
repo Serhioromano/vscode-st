@@ -17,7 +17,7 @@
         "compile": "tsc -p ./",
         "watch": "tsc -watch -p ./",
         "pretest": "npm run compile && npm run lint",
-        "lint": "eslint src --ext ts",
+        "lint": "eslint src",
         "vars": "env | grep npm_package_",
         "test": "node ./out/test/runTest.js",
         "token": "https://serhioromano.visualstudio.com/_usersSettings/tokens",
