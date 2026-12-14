@@ -71,7 +71,7 @@
         "chevrotain": "^12.0.0",
         "esbuild": "^0.28.1",
         "eslint": "^10.3.0",
-        "glob": "^13.0.6",
+        "glob": "^14.0.6",
         "langium-cli": "^4.2.1",
         "mocha": "^11.7.5",
         "typescript": "^6.0.3",
