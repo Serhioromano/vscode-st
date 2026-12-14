@@ -2,6 +2,10 @@
 
 All notable changes to the "st" extension will be documented in this file.
 
+## [Unreleased] 12/14/2026
+
+- fix: patch remaining Dependabot alerts (glob, minimatch, brace-expansion, qs, serialize-javascript, css-what) via npm overrides and upgrade `vsce` to `@vscode/vsce` 4 (#130, #131, #138, #139, #141, #142, #147)
+
 ## [1.13.4] 09/03/2026
 
 - fix: restore `@types/vscode` to `^1.36.0` to match `engines.vscode` and resolve the `vsce package` version-mismatch error
